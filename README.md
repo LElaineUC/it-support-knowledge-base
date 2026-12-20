@@ -6,7 +6,7 @@ Short troubleshooting articles for common Windows 11 issues, written as a career
 
 | # | Article | Tested by me? |
 |---|---------|---------------|
-| 1 | No internet access | Not yet |
+| 1 | [No internet access](articles/01-no-internet-access.md) | Partly: commands run on a working connection, outage not reproduced |
 | 2 | Slow PC | Not yet |
 | 3 | Corrupted system files | Not yet |
 | 4 | Wi-Fi connected but no internet | Not yet |
