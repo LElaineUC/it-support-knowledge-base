@@ -1,2 +1,40 @@
-# it-support-knowledge-base
-Troubleshooting articles for common Windows 11 and IT support issues, with honest notes on what I tested myself.
+\# IT Support Knowledge Base
+
+
+
+Short troubleshooting articles for common Windows 11 issues, written as a career changer moving into IT Support / Service Desk.
+
+
+
+\*\*How to read this repo:\*\* every article says whether I tested it on my own Windows 11 laptop or wrote it from official documentation. I don't claim testing I didn't do.
+
+
+
+| # | Article | Tested by me? |
+
+|---|---------|---------------|
+
+| 1 | No internet access | Not yet |
+
+| 2 | Slow PC | Not yet |
+
+| 3 | Corrupted system files | Not yet |
+
+| 4 | Wi-Fi connected but no internet | Not yet |
+
+| 5 | Setting up MFA on a Microsoft account | Docs-based |
+
+| 6 | Printer offline or not found | Docs-based |
+
+
+
+\## About me
+
+Healthcare operations and data background (8+ years). Google IT Support Professional Certificate, CompTIA Security+, Cisco Networking Academy.
+
+
+
+\## Privacy note
+
+Screenshots are redacted: no usernames, IP or MAC addresses, or computer names.
+
