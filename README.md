@@ -7,7 +7,7 @@ Short troubleshooting articles for common Windows 11 issues, written as a career
 | # | Article | Tested by me? |
 |---|---------|---------------|
 | 1 | [No internet access](articles/01-no-internet-access.md) | Partly: commands run on a working connection, outage not reproduced |
-| 2 | Slow PC | Not yet |
+| 2 | [Slow PC](articles/02-slow-pc.md) | Partly: readings taken on my laptop, no fixes applied |
 | 3 | Corrupted system files | Not yet |
 | 4 | Wi-Fi connected but no internet | Not yet |
 | 5 | Setting up MFA on a Microsoft account | Docs-based |
