@@ -8,7 +8,7 @@ Short troubleshooting articles for common Windows 11 issues, written as a career
 |---|---------|---------------|
 | 1 | [No internet access](articles/01-no-internet-access.md) | Partly: commands run on a working connection, outage not reproduced |
 | 2 | [Slow PC](articles/02-slow-pc.md) | Partly: readings taken on my laptop, no fixes applied |
-| 3 | Corrupted system files | Not yet |
+| 3 | [Corrupted system files](articles/03-corrupted-system-files.md) | Yes: DISM scan, repair and re-check, then sfc, all run on my laptop |
 | 4 | Wi-Fi connected but no internet | Not yet |
 | 5 | Setting up MFA on a Microsoft account | Docs-based |
 | 6 | Printer offline or not found | Docs-based |
