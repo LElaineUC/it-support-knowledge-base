@@ -10,8 +10,8 @@ Short troubleshooting articles for common Windows 11 issues, written as a career
 | 2 | [Slow PC](articles/02-slow-pc.md) | Partly: readings taken on my laptop, no fixes applied |
 | 3 | [Corrupted system files](articles/03-corrupted-system-files.md) | Yes: DISM scan, repair and re-check, then sfc, all run on my laptop |
 | 4 | [Wi-Fi connected but no internet](articles/04-wifi-connected-no-internet.md) | Partly: readings and connectivity checks on a working connection, outage not reproduced |
-| 5 | Setting up MFA on a Microsoft account | Docs-based |
-| 6 | Printer offline or not found | Docs-based |
+| 5 | [Setting up MFA on a Microsoft account](articles/05-microsoft-account-mfa.md) | Docs-based: written from Microsoft documentation, not tested by me |
+| 6 | [Printer offline or not found](articles/06-printer-offline-or-not-found.md) | Docs-based: written from Microsoft documentation, no printer to test with |
 
 ## About me
 
